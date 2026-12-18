@@ -73,6 +73,9 @@ const cols = [
             rel={'ext' in l && l.ext ? 'noopener noreferrer' : undefined}
           >{l.label}</a>
         ))}
+        {c.title === 'project & code' && (
+          <a class="f-contact" href="mailto:adarshkr.me62@gmail.com">Contact</a>
+        )}
       </nav>
     ))}
   </div>
@@ -156,6 +159,10 @@ const cols = [
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--amber);
+  }
+
+  .f-contact {
+    margin-top: 0;
   }
 
   .f-col a {
