@@ -3,12 +3,12 @@ import { getCollection } from 'astro:content';
 function cleanMarkdown(text: string): string {
   if (!text) return '';
   return text
-    .replace(/```[\s\S]*?```/g, ' ') // strip fenced code blocks
-    .replace(/`([^`]+)`/g, '$1')     // unwrap inline code
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') // unwrap links
-    .replace(/#+\s+/g, '')          // remove markdown headers
-    .replace(/[*_~>]/g, '')         // remove formatting characters
-    .replace(/\s+/g, ' ')           // collapse whitespace
+    .replace(/```[\s\S]*?```/g, ' ') 
+    .replace(/`([^`]+)`/g, '$1')    
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/#+\s+/g, '')          
+    .replace(/[*_~>]/g, '')        
+    .replace(/\s+/g, ' ')          
     .trim();
 }
 
