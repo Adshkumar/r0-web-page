@@ -40,10 +40,6 @@ const enabledProviders = (import.meta.env.PUBLIC_SUPABASE_PROVIDERS ?? "")
         <label class="sr-only" for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="Email" />
 
-        <!-- Password sign-in and password confirmation fields are intentionally removed; email auth uses magic links.
-        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Password" />
-        <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" placeholder="Confirm password" />
-        -->
         <button id="submit-button" class="primary-button" type="submit">
           <span class="button-label">Continue</span>
           <span class="spinner" aria-hidden="true" hidden></span>
